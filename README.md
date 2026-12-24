@@ -143,3 +143,7 @@ To remove, sign out first. Then run
 gnome-extensions disable terrakube-watch@terrakube.io
 gnome-extensions uninstall terrakube-watch@terrakube.io
 ```
+
+## License
+
+Terrakube Watch is licensed under the [Apache License 2.0](LICENSE).

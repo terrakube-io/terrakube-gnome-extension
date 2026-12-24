@@ -10,6 +10,7 @@ if unzip -Z1 "$zip" | grep -E '\.py(c|o)?$'; then
     echo "Unexpected non-native runtime in extension" >&2
     exit 1
 fi
+unzip -p "$zip" LICENSE | cmp - LICENSE
 unzip -p "$zip" terrakube.svg | cmp - src/terrakube.svg
 unzip -p "$zip" stylesheet.css | cmp - src/stylesheet.css
 for module in menu api native worker client model extension prefs; do
