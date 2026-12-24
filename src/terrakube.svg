@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Terrakube homepage Cube, https://terrakube.io/ -->
+  <polygon fill="#d9c7e9" points="5,35 5,13 24,2 24,24"/>
+  <polygon fill="#b694d7" points="24,2 43,13 43,35 24,24"/>
+  <polygon fill="#7a47b7" points="43,35 24,46 5,35 24,24"/>
+</svg>

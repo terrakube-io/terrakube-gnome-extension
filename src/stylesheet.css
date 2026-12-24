@@ -1,0 +1,27 @@
+.tk-watch { spacing: 6px; padding: 2px 6px; }
+.tk-line { spacing: 8px; }
+.tk-small { font-size: 0.86em; }
+.tk-title { font-size: 1.14em; font-weight: bold; }
+.tk-bold { font-weight: bold; }
+.tk-muted { color: #b9bbc8; font-size: 0.86em; }
+.tk-section { padding: 4px 3px 0; color: #cacbd6; font-weight: bold; font-size: 0.89em; }
+.tk-group { background-color: rgba(255,255,255,0.055); border-radius: 12px; spacing: 1px; }
+.tk-row, .tk-control, .tk-cell, .tk-card { padding: 6px 10px; border-radius: 9px; }
+.tk-control, .tk-card { background-color: rgba(255,255,255,0.075); }
+.tk-control { padding: 7px; }
+.tk-row:hover, .tk-control:hover, .tk-card:hover { background-color: rgba(255,255,255,0.14); }
+.tk-control:checked, .tk-card:checked, .tk-primary { background-color: #514075; color: white; }
+.tk-primary:hover { background-color: #674e96; }
+.tk-control:focus, .tk-row:focus, .tk-card:focus { box-shadow: inset 0 0 0 2px #bda5ee; }
+.tk-badge { spacing: 4px; border-radius: 7px; padding: 4px 6px; font-weight: bold; font-size: 0.86em; }
+.tk-footer { padding-top: 7px; border-top: 1px solid rgba(255,255,255,0.12); spacing: 8px; }
+.tk-surface { background-color: #252527; }
+.tk-wrapper { padding: 0 6px; spacing: 0; color: #f6f5f7; }
+.tk-row { text-align: left; }
+.tk-pager { spacing: 14px; padding-top: 2px; }
+.tk-pager .tk-control { padding: 4px 9px; }
+.tk-control:disabled { color: #777781; background-color: transparent; }
+.tk-link { padding: 4px 6px; color: #c7b5ff; }
+.tk-link:hover, .tk-link:focus { background-color: #474054; border-radius: 6px; }
+.tk-record { spacing: 3px; }
+.tk-hint { font-size: 0.86em; font-weight: bold; }

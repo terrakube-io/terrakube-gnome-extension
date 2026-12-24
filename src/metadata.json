@@ -1,0 +1,8 @@
+{
+  "uuid": "terrakube-watch@terrakube.io",
+  "name": "Terrakube Watch",
+  "description": "Monitor Terrakube projects, workspace runs, policies and cost estimates.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.terrakube-watch",
+  "version": 8
+}
